@@ -1,0 +1,6 @@
+com\mycompany\chatapplication\ServerMain.class
+com\mycompany\chatapplication\ThreadRicevi.class
+com\mycompany\chatapplication\ThreadConnessione.class
+com\mycompany\chatapplication\ClientMain.class
+com\mycompany\chatapplication\ThreadInvio.class
+com\mycompany\chatapplication\ListaClient.class
